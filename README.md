@@ -4,17 +4,17 @@
 
 | 原来的客厅 | AI 布置后 |
 | :---: | :---: |
-| ![原图里的沙发和楼梯](examples/room-before.jpg) | ![楼梯旁多了一棵树，沙发上搭着红毯](examples/room.png) |
+| <a href="examples/room-before.jpg"><img src="https://cdn.jsdelivr.net/gh/tonyfeng2018/mini-christmas@v2.0.0/examples/room-before.jpg" width="410" alt="原图里的沙发和楼梯"></a> | <a href="examples/room.png"><img src="https://cdn.jsdelivr.net/gh/tonyfeng2018/mini-christmas@v2.0.0/examples/room.png" width="410" alt="楼梯旁多了一棵树，沙发上搭着红毯"></a> |
 
 > 楼梯边那块空地，终于等到了十二月。🎄
 
-[下载 V2 技能包](https://github.com/tonyfeng2018/mini-christmas/releases/download/v2.0.0/mini-christmas-v2.zip) · [免安装口令](prompts.txt) · [查看完整 Skill](SKILL.md)
+[下载 V2 技能包](https://github.com/tonyfeng2018/mini-christmas/releases/download/v2.0.0/mini-christmas-v2.zip) · [免安装口令](prompts.txt) · [查看完整 Skill](SKILL.md) · [浏览全部图片](examples/)
 
 ## 第一次用，选一种方式就好
 
 ### ① 把链接和需求一起发给 Agent
 
-打开 WorkBuddy、豆包或你常用的 AI 助手。如果当前对话能访问 GitHub，复制整段发过去。最后两行可以换成你自己的场景。
+打开 WorkBuddy、豆包或你常用的 AI 助手。如果当前对话能访问 GitHub，复制整段发过去。把下面的街角场景换成你自己的故事就行。
 
 ```text
 请先读取这个链接里的圣诞朋友圈相机使用说明，按它完成下面的任务。
@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/tonyfeng2018/mini-christmas/main/SKILL.md
 
 **这次生成的图**里，面包袋上系着红绳和松枝，店门上的圣诞花环就在眼前。没有上传参考照。
 
-<img src="examples/street.png" width="390" alt="第一人称视角的圣诞街角，一只手拿着法棍，右边的面包店挂着花环">
+<img src="https://cdn.jsdelivr.net/gh/tonyfeng2018/mini-christmas@v2.0.0/examples/street.png" width="390" alt="第一人称视角的圣诞街角，一只手拿着法棍，右边的面包店挂着花环">
 
 - 自然版　天刚暗，面包店的灯就亮了。我和一根法棍在街角等你。🥖
 - 俏皮版　再不来，给你买的法棍就要短一截了。
@@ -62,7 +62,7 @@ https://raw.githubusercontent.com/tonyfeng2018/mini-christmas/main/SKILL.md
 
 | 营业中的面包店 | AI 布置后 |
 | :---: | :---: |
-| ![实拍面包店，玻璃窗和木柜台](examples/shop-before.jpg) | ![AI 在店铺玻璃上加了花环，柜台边挂了松枝灯串](examples/shop.png) |
+| <a href="examples/shop-before.jpg"><img src="https://cdn.jsdelivr.net/gh/tonyfeng2018/mini-christmas@v2.0.0/examples/shop-before.jpg" width="410" alt="实拍面包店，玻璃窗和木柜台"></a> | <a href="examples/shop.png"><img src="https://cdn.jsdelivr.net/gh/tonyfeng2018/mini-christmas@v2.0.0/examples/shop.png" width="410" alt="AI 在店铺玻璃上加了花环，柜台边挂了松枝灯串"></a> |
 
 原来的俯拍视角保留了，装饰集中在窗边和柜台前沿，餐桌仍是画面的一部分。
 
@@ -74,7 +74,7 @@ https://raw.githubusercontent.com/tonyfeng2018/mini-christmas/main/SKILL.md
 
 | 早餐原图 | AI 布置后 |
 | :---: | :---: |
-| ![窗边的早餐桌和正在倒出的咖啡](examples/coffee-before.jpg) | ![左边的黑壶系了格纹蝴蝶结，右边桌角多了松枝红球](examples/coffee.png) |
+| <a href="examples/coffee-before.jpg"><img src="https://cdn.jsdelivr.net/gh/tonyfeng2018/mini-christmas@v2.0.0/examples/coffee-before.jpg" width="410" alt="窗边的早餐桌和正在倒出的咖啡"></a> | <a href="examples/coffee.png"><img src="https://cdn.jsdelivr.net/gh/tonyfeng2018/mini-christmas@v2.0.0/examples/coffee.png" width="410" alt="左边的黑壶系了格纹蝴蝶结，右边桌角多了松枝红球"></a> |
 
 壶上的格纹和桌角的红球互相呼应，窗外依然是早晨的光。
 
