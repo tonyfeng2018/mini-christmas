@@ -8,7 +8,7 @@
 
 > 楼梯边那块空地，终于等到了十二月。🎄
 
-[下载 V2 技能包](https://raw.githubusercontent.com/tonyfeng2018/mini-christmas/main/mini-christmas-v2.zip) · [免安装口令](prompts.txt) · [查看完整 Skill](SKILL.md)
+[下载 V2 技能包](https://github.com/tonyfeng2018/mini-christmas/releases/download/v2.0.0/mini-christmas-v2.zip) · [免安装口令](prompts.txt) · [查看完整 Skill](SKILL.md)
 
 ## 第一次用，选一种方式就好
 
@@ -48,7 +48,7 @@ https://raw.githubusercontent.com/tonyfeng2018/mini-christmas/main/SKILL.md
 
 ### ③ WorkBuddy，装好以后反复用
 
-1. 下载 [mini-christmas-v2.zip](https://raw.githubusercontent.com/tonyfeng2018/mini-christmas/main/mini-christmas-v2.zip)，里面只有技能说明和配置。
+1. 下载 [mini-christmas-v2.zip](https://github.com/tonyfeng2018/mini-christmas/releases/download/v2.0.0/mini-christmas-v2.zip)，里面只有技能说明和配置。
 2. 在 WorkBuddy 左侧打开「专家·技能·连接器」，进入「技能」，点「添加技能」→「上传技能」，选择下载的技能包。界面变化时可查 [WorkBuddy 官方说明](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
 3. 确认技能已启用，打开对话，上传一张照片，再说「用 mini-christmas 给这张照片加点圣诞装饰，保留原来的光线，配两句朋友圈文案」。
 
