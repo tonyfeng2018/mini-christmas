@@ -1,0 +1,4 @@
+interface:
+  display_name: "圣诞朋友圈相机"
+  short_description: "给日常照片加写实圣诞装饰，或用一句话生成圣诞组图和朋友圈配文"
+  default_prompt: "用 $mini-christmas 给我的照片加一点真实的圣诞装饰，保持原构图，配两句朋友圈文案。如果我只提供创作描述，就按描述生成圣诞组图。"
