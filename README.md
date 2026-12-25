@@ -48,6 +48,23 @@ https://raw.githubusercontent.com/tonyfeng2018/mini-christmas/main/SKILL.md
 
 ### ③ WorkBuddy，装好以后反复用
 
+**最快用法**　点下面代码框右上角的复制按钮，把整段粘贴到 WorkBuddy 对话框里发送。
+
+```text
+请学习这个圣诞朋友圈相机 Skill，先读仓库里的 SKILL.md。
+https://github.com/tonyfeng2018/mini-christmas
+
+我想给照片加圣诞装饰，或者用文字生成圣诞图，再配两句朋友圈文案。
+读完请告诉我可以开始了，等我发照片或描述场景。如果打不开链接，请直接告诉我。
+```
+
+等它回复后，在同一个对话里任选一种说法。
+
+- **有照片**　上传客厅照，再说「在楼梯旁加一棵圣诞树，保留原来的家具和光线，配两句朋友圈文案。」
+- **没照片**　直接说「我还在工位改方案，窗外是下班车流。帮我生成一张有圣诞气氛的写实照片，配两句好笑的文案。」
+
+**想在新对话里也能用，或链接打不开时**，可以手动安装技能包。
+
 1. 下载 [mini-christmas-v2.zip](https://github.com/tonyfeng2018/mini-christmas/releases/download/v2.0.0/mini-christmas-v2.zip)，里面只有技能说明和配置。
 2. 在 WorkBuddy 左侧打开「专家·技能·连接器」，进入「技能」，点「添加技能」→「上传技能」，选择下载的技能包。界面变化时可查 [WorkBuddy 官方说明](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
 3. 确认技能已启用，打开对话，上传一张照片，再说「用 mini-christmas 给这张照片加点圣诞装饰，保留原来的光线，配两句朋友圈文案」。
