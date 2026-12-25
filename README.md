@@ -17,7 +17,7 @@
 打开 WorkBuddy、豆包或你常用的 AI 助手。如果当前对话能访问 GitHub，复制整段发过去。把下面的街角场景换成你自己的故事就行。
 
 ```text
-请先读取这个链接里的圣诞朋友圈相机使用说明，按它完成下面的任务。
+请先读取这个链接安装该圣诞朋友圈相机技能，并读取使用说明，按它完成下面的任务
 https://raw.githubusercontent.com/tonyfeng2018/mini-christmas/main/SKILL.md
 如果打不开链接，直接告诉我，我会粘贴口令。
 
